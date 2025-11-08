@@ -1,0 +1,21 @@
+# Core ML stack
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Model zoo / backbones
+timm>=0.9.16
+
+# Data + utilities
+numpy>=1.24.0
+pandas>=2.0.0
+pillow>=9.5.0
+
+# Training UX
+tqdm>=4.66.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Metrics & splits
+scikit-learn>=1.3.0
